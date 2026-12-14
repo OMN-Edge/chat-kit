@@ -1,6 +1,6 @@
 {
   "name": "@omn-edge/chat-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "type": "module",
   "description": "A chat for a web app, as a chatting site has it: the button, the panel over the page that fits above a phone's keyboard, the box a question is typed in, the answer in Markdown, and the screen read in the app's own words so an answer can point at a control and show it. Themed by CSS variables, worded by the app. Imports nothing of the app that uses it.",
@@ -43,6 +43,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "check": "./scripts/check.sh",
+    "prepack": "npm run build",
     "prepublishOnly": "./scripts/check.sh"
   },
   "peerDependencies": {

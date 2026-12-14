@@ -70,7 +70,7 @@ The conversation and its state, what is sent to a model and how, the tools and w
 
 ## Releasing
 
-Raise `version` in `package.json` and add the version to `CHANGELOG.md`, merge to `main`, then tag that commit `v<version>` and push the tag. The release workflow (`.github/workflows/release.yml`) runs the checks, attaches the packed package to a GitHub release of the tag, and, when the repository's variable `NPM_PUBLISH` is `true`, publishes it to npm through npm's trusted publishing, with a provenance statement naming the commit it was built from. Until it is on npm, an app installs a version by its release's address: `npm install https://github.com/OMN-Edge/chat-kit/releases/download/v0.1.0/omn-edge-chat-kit-0.1.0.tgz`. A published version is never changed: a fix is the next version.
+Raise `version` in `package.json` and add the version to `CHANGELOG.md`, merge to `main`, then tag that commit `v<version>` and push the tag. The release workflow (`.github/workflows/release.yml`) runs the checks, attaches the packed package to a GitHub release of the tag, and, when the repository's variable `NPM_PUBLISH` is `true`, publishes it to npm through npm's trusted publishing, with a provenance statement naming the commit it was built from. Until it is on npm, an app installs a version by its release's address: `npm install https://github.com/OMN-Edge/chat-kit/releases/download/v0.1.1/omn-edge-chat-kit-0.1.1.tgz`. A published version is never changed: a fix is the next version.
 
 ## Licence
 
